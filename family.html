@@ -1,0 +1,1137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Family | Where My Heart Belongs</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap"
+          rel="stylesheet">
+</head>
+
+<body class="family-body">
+
+    <!-- NAVIGATION BAR -->
+
+    <nav class="main-navigation">
+        <a href="home.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="experience.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="family.html" class="active">Family</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- MAGICAL FIREFLIES -->
+
+    <div id="familyFireflies"
+         aria-hidden="true"></div>
+
+    <main class="family-main">
+
+        <!-- PAGE HEADING -->
+
+        <header class="family-heading">
+
+            <p class="family-chapter">CHAPTER IV</p>
+
+            <div class="family-ornament">
+                ❦ ───── ✧ ───── ❦
+            </div>
+
+            <h1>Where My Heart Belongs</h1>
+
+            <p class="family-handwriting">
+                The Roots of My Story
+            </p>
+
+            <p class="family-intro">
+                Every family has a story, and this is mine.
+            </p>
+
+        </header>
+
+
+        <!-- FAMILY GROUP PHOTO -->
+
+        <section class="family-group">
+
+            <figure class="family-group-frame">
+
+                <img src="images/family.jpg"
+                     alt="My family">
+
+                <figcaption>
+                    Six hearts, one home.
+                </figcaption>
+
+            </figure>
+
+            <p>
+                Together, we make a little world
+                filled with memories.
+            </p>
+
+        </section>
+
+
+        <!-- FAMILY TREE -->
+
+        <section class="family-tree">
+
+            <div class="family-ornament">
+                ❦ ───── ✧ ───── ❦
+            </div>
+
+            <h2>Meet My Family</h2>
+
+            <p class="family-intro">
+                Click on a portrait to discover their story.
+            </p>
+
+
+            <!-- PARENTS -->
+
+            <div class="family-parents">
+
+                <button class="family-person"
+                        onclick="openFamily(0)">
+
+                    <span class="family-frame">
+
+                        <img src="images/father.jpg"
+                             alt="My father">
+
+                    </span>
+
+                    <span class="family-name">
+                        My Father
+                    </span>
+
+                    <small>
+                        The roots of our family
+                    </small>
+
+                </button>
+
+
+                <button class="family-person"
+                        onclick="openFamily(1)">
+
+                    <span class="family-frame">
+
+                        <img src="images/mother.jpg"
+                             alt="My mother">
+
+                    </span>
+
+                    <span class="family-name">
+                        My Mother
+                    </span>
+
+                    <small>
+                        The warmth of our home
+                    </small>
+
+                </button>
+
+            </div>
+
+
+            <!-- FAMILY TREE CONNECTION -->
+
+            <div class="family-branch">
+                <span>❦</span>
+            </div>
+
+
+            <!-- FOUR SIBLINGS -->
+
+            <div class="family-children">
+
+
+                <!-- ELDEST DAUGHTER -->
+
+                <button class="family-person"
+                        onclick="openFamily(2)">
+
+                    <span class="family-frame">
+
+                        <img src="images/me.jpg"
+                             alt="My portrait">
+
+                    </span>
+
+                    <span class="family-name">
+                        Me
+                    </span>
+
+                    <small>The eldest daughter</small>
+
+                </button>
+
+
+                <!-- FIRST YOUNGER BROTHER -->
+
+                <button class="family-person"
+                        onclick="openFamily(3)">
+
+                    <span class="family-frame">
+
+                        <img src="images/brother1.jpg"
+                             alt="My younger brother">
+
+                    </span>
+
+                    <span class="family-name">
+                        My Brother
+                    </span>
+
+                    <small>The second child</small>
+
+                </button>
+
+
+                <!-- YOUNGER SISTER -->
+
+                <button class="family-person"
+                        onclick="openFamily(4)">
+
+                    <span class="family-frame">
+
+                        <img src="images/sister.jpg"
+                             alt="My younger sister">
+
+                    </span>
+
+                    <span class="family-name">
+                        My Sister
+                    </span>
+
+                    <small>The third child</small>
+
+                </button>
+
+
+                <!-- YOUNGEST BROTHER -->
+
+                <button class="family-person"
+                        onclick="openFamily(5)">
+
+                    <span class="family-frame">
+
+                        <img src="images/brother2.jpg"
+                             alt="My youngest brother">
+
+                    </span>
+
+                    <span class="family-name">
+                        My Little Brother
+                    </span>
+
+                    <small>The youngest child</small>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE ENDING -->
+
+        <footer class="family-ending">
+
+            <div class="family-ornament">
+                ❦ ───── ✧ ───── ❦
+            </div>
+
+            <p>
+                Different hearts, different stories,
+                but always one family.
+            </p>
+
+            <div class="family-buttons">
+
+                <a href="home.html#chapters">
+                    ← Return to Chapters
+                </a>
+
+                <a href="gallery.html">
+                    Continue My Journey →
+                </a>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+
+    <!-- 3D FAMILY POPUP -->
+
+    <dialog id="familyPopup"
+            class="family-popup"
+            aria-labelledby="familyTitle">
+
+        <div class="family-memory">
+
+            <button type="button"
+                    class="family-close"
+                    onclick="closeFamily()"
+                    aria-label="Close portrait">
+
+                &times;
+
+            </button>
+
+            <div class="family-ornament">
+                ❦ ───── ✧ ───── ❦
+            </div>
+
+            <p class="family-popup-label">
+                A PIECE OF MY HEART
+            </p>
+
+            <div class="family-popup-frame">
+
+                <img id="familyImage"
+                     alt="Family portrait">
+
+            </div>
+
+            <h2 id="familyTitle"></h2>
+
+            <p id="familyRole"></p>
+
+            <p id="familyDescription"></p>
+
+
+            <!-- POPUP NAVIGATION -->
+
+            <div class="family-controls">
+
+                <button onclick="changeFamily(-1)"
+                        aria-label="Previous family member">
+                    ❮
+                </button>
+
+                <span id="familyCounter">
+                    01 / 06
+                </span>
+
+                <button onclick="changeFamily(1)"
+                        aria-label="Next family member">
+                    ❯
+                </button>
+
+            </div>
+
+            <div class="family-ornament">
+                ❦ ───── ❦
+            </div>
+
+        </div>
+
+    </dialog>
+
+
+    <script>
+
+        // =============================
+        // MY FAMILY COLLECTION
+        // =============================
+
+        const familyMembers = [
+
+            {
+                title: "My Father",
+                role: "The roots of our family",
+                image: "images/father.jpg",
+                description: "My father is an important part of our family story. His presence is one of the many things that make our house feel like home."
+            },
+
+            {
+                title: "My Mother",
+                role: "The warmth of our home",
+                image: "images/mother.jpg",
+                description: "My mother holds a special place in our family. She is part of the little moments and beautiful memories that make our family story meaningful."
+            },
+
+            {
+                title: "Me",
+                role: "The eldest daughter",
+                image: "images/me.jpg",
+                description: "I am the eldest daughter and the first of four siblings. Being the eldest is a unique part of my journey, filled with learning, growing and creating memories together."
+            },
+
+            {
+                title: "My Brother",
+                role: "The second child",
+                image: "images/brother1.jpg",
+                description: "My younger brother is the second child in our family. He is another special chapter in the story of our lives together."
+            },
+
+            {
+                title: "My Sister",
+                role: "The third child",
+                image: "images/sister.jpg",
+                description: "My younger sister is the third child in our family. She brings her own personality and colours to our little family story."
+            },
+
+            {
+                title: "My Little Brother",
+                role: "The youngest child",
+                image: "images/brother2.jpg",
+                description: "My youngest brother is the last of four siblings. He completes our little family of six and is part of the memories we continue to create together."
+            }
+
+        ];
+
+
+        // =============================
+        // FAMILY PORTRAIT POPUP
+        // =============================
+
+        const familyPopup =
+            document.getElementById("familyPopup");
+
+        let currentFamily = 0;
+
+
+        function openFamily(index) {
+
+            currentFamily = index;
+
+            displayFamily();
+
+            familyPopup.showModal();
+
+        }
+
+
+        function displayFamily() {
+
+            const member = familyMembers[currentFamily];
+
+            document.getElementById("familyImage")
+                .src = member.image;
+
+            document.getElementById("familyImage")
+                .alt = member.title;
+
+            document.getElementById("familyTitle")
+                .textContent = member.title;
+
+            document.getElementById("familyRole")
+                .textContent = member.role;
+
+            document.getElementById("familyDescription")
+                .textContent = member.description;
+
+            document.getElementById("familyCounter")
+                .textContent =
+                    String(currentFamily + 1)
+                    .padStart(2, "0")
+                    + " / "
+                    + String(familyMembers.length)
+                    .padStart(2, "0");
+
+
+            // Restart portrait animation
+
+            const frame = document.querySelector(
+                ".family-popup-frame"
+            );
+
+            frame.style.animation = "none";
+
+            void frame.offsetWidth;
+
+            frame.style.animation = "";
+
+        }
+
+
+        function changeFamily(direction) {
+
+            currentFamily =
+                (currentFamily + direction
+                + familyMembers.length)
+                % familyMembers.length;
+
+            displayFamily();
+
+        }
+
+
+        function closeFamily() {
+
+            familyPopup.close();
+
+        }
+
+
+        familyPopup.addEventListener("click", function(event) {
+
+            if (event.target === familyPopup) {
+
+                closeFamily();
+
+            }
+
+        });
+
+
+        // =============================
+        // MAGICAL FIREFLIES
+        // =============================
+
+        const familyFireflies =
+            document.getElementById("familyFireflies");
+
+        for (let i = 0; i < 35; i++) {
+
+            const light = document.createElement("span");
+
+            light.className = "family-firefly";
+
+            light.style.left =
+                Math.random() * 100 + "%";
+
+            light.style.top =
+                Math.random() * 100 + "%";
+
+            light.style.animationDuration =
+                (5 + Math.random() * 8) + "s";
+
+            light.style.animationDelay =
+                (Math.random() * -10) + "s";
+
+            familyFireflies.appendChild(light);
+
+        }
+
+    </script>
+
+<!-- =====================================
+     THE ENCHANTED TIMEKEEPER
+====================================== -->
+
+<aside class="enchanted-timekeeper"
+       id="enchantedTimekeeper">
+
+    <!-- MINIMIZE BUTTON -->
+
+    <button class="timekeeper-toggle"
+            id="timekeeperToggle"
+            aria-label="Minimize clock"
+            aria-expanded="true">
+
+        −
+
+    </button>
+
+    <div class="timekeeper-heading">
+        ❦ TIMEKEEPER ❦
+    </div>
+
+    <div id="timekeeperContent">
+
+        <!-- ANALOG CLOCK -->
+
+        <div class="enchanted-clock">
+
+            <div class="clock-inner-border"></div>
+
+            <div id="clockNumbers"></div>
+
+            <div class="clock-hand hour-hand"
+                 id="hourHand"></div>
+
+            <div class="clock-hand minute-hand"
+                 id="minuteHand"></div>
+
+            <div class="clock-hand second-hand"
+                 id="secondHand"></div>
+
+            <div class="clock-center"></div>
+
+            <!-- DECORATIONS -->
+
+            <span class="clock-leaf clock-leaf-left">
+                ❦
+            </span>
+
+            <span class="clock-leaf clock-leaf-right">
+                ❧
+            </span>
+
+            <span class="clock-butterfly">
+                🦋
+            </span>
+
+        </div>
+
+        <!-- DIGITAL CLOCK -->
+
+        <div id="digitalClock">
+            --:--:--
+        </div>
+
+        <!-- DATE -->
+
+        <div id="clockDay"></div>
+
+        <div id="clockDate"></div>
+
+        <div class="clock-timezone">
+            MALAYSIA TIME
+        </div>
+
+        <div class="clock-ornament">
+            ❦ ─── ✧ ─── ❦
+        </div>
+
+        <p class="clock-quote">
+            Every second holds a little magic.
+        </p>
+
+    </div>
+
+</aside>
+
+<script>
+
+(function () {
+
+    // =====================================
+    // THE ENCHANTED TIMEKEEPER
+    // =====================================
+
+    const timekeeper =
+        document.getElementById("enchantedTimekeeper");
+
+    const clockNumbers =
+        document.getElementById("clockNumbers");
+
+    const hourHand =
+        document.getElementById("hourHand");
+
+    const minuteHand =
+        document.getElementById("minuteHand");
+
+    const secondHand =
+        document.getElementById("secondHand");
+
+    const digitalClock =
+        document.getElementById("digitalClock");
+
+    const clockDay =
+        document.getElementById("clockDay");
+
+    const clockDate =
+        document.getElementById("clockDate");
+
+    const timekeeperToggle =
+        document.getElementById("timekeeperToggle");
+
+    const timekeeperContent =
+        document.getElementById("timekeeperContent");
+
+
+    // =====================================
+    // ROMAN NUMERALS
+    // =====================================
+
+    const romanNumbers = [
+
+        "XII", "I", "II", "III",
+        "IV", "V", "VI", "VII",
+        "VIII", "IX", "X", "XI"
+
+    ];
+
+    romanNumbers.forEach((number, index) => {
+
+        const numeral =
+            document.createElement("span");
+
+        numeral.className = "clock-number";
+
+        numeral.textContent = number;
+
+        const angle =
+            index * Math.PI / 6;
+
+        const x =
+            50 + 39 * Math.sin(angle);
+
+        const y =
+            50 - 39 * Math.cos(angle);
+
+        numeral.style.left = x + "%";
+
+        numeral.style.top = y + "%";
+
+        clockNumbers.appendChild(numeral);
+
+    });
+
+
+    // =====================================
+    // CREATE CLOCK TICK MARKS
+    // =====================================
+
+    for (let i = 0; i < 60; i++) {
+
+        const tick =
+            document.createElement("span");
+
+        tick.className = "clock-tick";
+
+        if (i % 5 === 0) {
+
+            tick.classList.add("major-tick");
+
+        }
+
+        tick.style.transform =
+            `rotate(${i * 6}deg)`;
+
+        clockNumbers.appendChild(tick);
+
+    }
+
+
+    // =====================================
+    // MALAYSIA TIME FORMAT
+    // =====================================
+
+    const malaysiaTime = new Intl.DateTimeFormat(
+        "en-GB",
+        {
+            timeZone: "Asia/Kuala_Lumpur",
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hourCycle: "h23"
+        }
+    );
+
+
+    // =====================================
+    // UPDATE ANALOG AND DIGITAL CLOCK
+    // =====================================
+
+    function updateEnchantedClock() {
+
+        const now = new Date();
+
+        const timeParts =
+            malaysiaTime.formatToParts(now);
+
+        const parts = Object.fromEntries(
+
+            timeParts.map(part => [
+
+                part.type,
+                part.value
+
+            ])
+
+        );
+
+        const hours = Number(parts.hour);
+
+        const minutes = Number(parts.minute);
+
+        const seconds = Number(parts.second);
+
+
+        // ANALOG CLOCK
+
+        const hourDegrees =
+            (hours % 12) * 30 +
+            minutes * 0.5 +
+            seconds / 120;
+
+        const minuteDegrees =
+            minutes * 6 +
+            seconds * 0.1;
+
+        const secondDegrees =
+            seconds * 6;
+
+
+        hourHand.style.transform =
+            `rotate(${hourDegrees}deg)`;
+
+        minuteHand.style.transform =
+            `rotate(${minuteDegrees}deg)`;
+
+        secondHand.style.transform =
+            `rotate(${secondDegrees}deg)`;
+
+
+        // DIGITAL CLOCK
+
+        digitalClock.textContent =
+            now.toLocaleTimeString("en-US", {
+
+                timeZone: "Asia/Kuala_Lumpur",
+
+                hour: "2-digit",
+
+                minute: "2-digit",
+
+                second: "2-digit",
+
+                hour12: true
+
+            });
+
+
+        // DAY
+
+        clockDay.textContent =
+            now.toLocaleDateString("en-GB", {
+
+                timeZone: "Asia/Kuala_Lumpur",
+
+                weekday: "long"
+
+            });
+
+
+        // DATE
+
+        clockDate.textContent =
+            now.toLocaleDateString("en-GB", {
+
+                timeZone: "Asia/Kuala_Lumpur",
+
+                day: "numeric",
+
+                month: "long",
+
+                year: "numeric"
+
+            });
+
+    }
+
+
+    // START CLOCK
+
+    updateEnchantedClock();
+
+    setInterval(updateEnchantedClock, 1000);
+
+
+    // =====================================
+    // MINIMIZE AND EXPAND CLOCK
+    // =====================================
+
+    function setClockMinimized(minimized) {
+
+        timekeeper.classList.toggle(
+            "timekeeper-minimized",
+            minimized
+        );
+
+        timekeeperContent.hidden = minimized;
+
+        timekeeperToggle.textContent =
+            minimized ? "+" : "−";
+
+        timekeeperToggle.setAttribute(
+            "aria-expanded",
+            String(!minimized)
+        );
+
+        timekeeperToggle.setAttribute(
+            "aria-label",
+            minimized
+                ? "Expand clock"
+                : "Minimize clock"
+        );
+
+    }
+
+
+    // REMEMBER CLOCK PREFERENCE
+
+    let savedPreference = null;
+
+    try {
+
+        savedPreference =
+            localStorage.getItem("enchantedClock");
+
+    } catch (error) {
+
+        // Clock still works without localStorage.
+
+    }
+
+    const isMobile =
+        window.matchMedia("(max-width: 600px)").matches;
+
+    setClockMinimized(
+
+        savedPreference === null
+
+            ? isMobile
+
+            : savedPreference === "minimized"
+
+    );
+
+
+    // TOGGLE BUTTON
+
+    timekeeperToggle.addEventListener(
+        "click",
+        function () {
+
+            const minimized =
+                !timekeeper.classList.contains(
+                    "timekeeper-minimized"
+                );
+
+            setClockMinimized(minimized);
+
+            try {
+
+                localStorage.setItem(
+
+                    "enchantedClock",
+
+                    minimized
+                        ? "minimized"
+                        : "expanded"
+
+                );
+
+            } catch (error) {
+
+                // Storage unavailable.
+
+            }
+
+        }
+    );
+
+})();
+
+</script>
+
+<!-- BACK TO TOP BUTTON -->
+
+<button id="backToTop"
+        class="enchanted-back-top"
+        type="button"
+        title="Back to Top"
+        aria-label="Back to top">
+
+    <span class="back-top-arrow">
+        ↑
+    </span>
+
+    <span class="back-top-leaf">
+        ❧
+    </span>
+
+    <span class="back-top-sparkle">
+        ✧
+    </span>
+
+    <span class="back-top-tooltip">
+        Back to Top
+    </span>
+
+</button>
+
+<script>
+
+(function () {
+
+    const backToTop =
+        document.getElementById("backToTop");
+
+
+    // SHOW BUTTON WHEN SCROLLING DOWN
+
+    function toggleBackToTop() {
+
+        if (window.scrollY > 300) {
+
+            backToTop.classList.add("show");
+
+        } else {
+
+            backToTop.classList.remove("show");
+
+        }
+
+    }
+
+    window.addEventListener(
+        "scroll",
+        toggleBackToTop,
+        { passive: true }
+    );
+
+    toggleBackToTop();
+
+
+    // SMOOTH SCROLL TO TOP
+
+    backToTop.addEventListener("click", function () {
+
+        const reducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+        window.scrollTo({
+
+            top: 0,
+
+            behavior: reducedMotion
+                ? "instant"
+                : "smooth"
+
+        });
+
+    });
+
+})();
+
+</script>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="audio/instrumental.mp3"
+            type="audio/mpeg">
+</audio>
+
+<button id="musicToggle"
+        class="global-music-button"
+        type="button">
+    ♫ Play Music
+</button>
+
+<script>
+
+// =====================================
+// GLOBAL BACKGROUND MUSIC
+// =====================================
+
+(function () {
+
+    const music = document.getElementById("backgroundMusic");
+    const musicButton = document.getElementById("musicToggle");
+
+    music.volume = 0.3;
+
+    // Restore previous music preference
+
+    let musicEnabled =
+        localStorage.getItem("musicEnabled") !== "false";
+
+    const savedTime =
+        Number(localStorage.getItem("musicTime")) || 0;
+
+    // Continue from previous page
+
+    music.addEventListener("loadedmetadata", function () {
+
+        if (savedTime < music.duration) {
+            music.currentTime = savedTime;
+        }
+
+        if (musicEnabled) {
+            playMusic();
+        }
+
+    }, { once: true });
+
+    // Play music
+
+    function playMusic() {
+
+        music.play().catch(function () {
+            musicButton.textContent = "♫ Play Music";
+        });
+
+    }
+
+    // Play / Pause button
+
+    musicButton.addEventListener("click", function () {
+
+        if (music.paused) {
+
+            musicEnabled = true;
+            localStorage.setItem("musicEnabled", "true");
+
+            playMusic();
+
+        } else {
+
+            musicEnabled = false;
+            localStorage.setItem("musicEnabled", "false");
+
+            music.pause();
+
+        }
+
+    });
+
+    // Update button text
+
+    music.addEventListener("play", function () {
+        musicButton.textContent = "Ⅱ Pause Music";
+    });
+
+    music.addEventListener("pause", function () {
+        musicButton.textContent = "♫ Play Music";
+    });
+
+    // Save current music position
+
+    music.addEventListener("timeupdate", function () {
+
+        localStorage.setItem(
+            "musicTime",
+            music.currentTime
+        );
+
+    });
+
+    // Save position before changing page
+
+    window.addEventListener("pagehide", function () {
+
+        localStorage.setItem(
+            "musicTime",
+            music.currentTime
+        );
+
+    });
+
+})();
+
+</script>
+
+</body>
+</html>
